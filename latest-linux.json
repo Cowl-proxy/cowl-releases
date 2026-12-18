@@ -1,19 +1,19 @@
 {
-  "version": "0.42.0",
+  "version": "0.43.0",
   "channel": "stable",
-  "pub_date": "2026-11-25T23:39:49.179586Z",
+  "pub_date": "2026-12-18T00:00:07.164946Z",
   "min_supported": "0.38.0",
-  "notes_url": "https://github.com/Cowl-proxy/cowl-releases/releases/tag/0.42.0",
+  "notes_url": "https://github.com/Cowl-proxy/cowl-releases/releases/tag/0.43.0",
   "artifacts": {
     "linux-amd64-deb": {
       "file": "Cowl-linux-x64.deb",
-      "sha256": "089ab981398a38ef2247244268934ece8dc7c3902bdae37f8249844a0eb9211a",
-      "size": 34736156
+      "sha256": "514ce263f17842266d6702e31889d8032c9a6a15e1a5b70ceef6b9c928e8006e",
+      "size": 34476604
     },
     "linux-amd64-rpm": {
       "file": "Cowl-linux-x64.rpm",
-      "sha256": "f39a04b97bc9c8660a399fe7c149ebf18aa3dcef62d8e53b4107698deca1acfb",
-      "size": 35846529
+      "sha256": "71229cbd0377e9ec7f6d2783d2869b151e6ec3259478f920f5eae1e65b347c47",
+      "size": 35584212
     }
   }
 }
