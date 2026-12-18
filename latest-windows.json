@@ -1,14 +1,14 @@
 {
-  "version": "0.42.0",
+  "version": "0.43.0",
   "channel": "stable",
-  "pub_date": "2026-11-25T23:39:49.399039Z",
+  "pub_date": "2026-12-18T00:00:07.383181Z",
   "min_supported": "0.38.0",
-  "notes_url": "https://github.com/Cowl-proxy/cowl-releases/releases/tag/0.42.0",
+  "notes_url": "https://github.com/Cowl-proxy/cowl-releases/releases/tag/0.43.0",
   "artifacts": {
     "windows-x64-setup": {
       "file": "Cowl-windows-x64-setup.exe",
-      "sha256": "747ed71e37883792b48e72b758c0ab3d6346a418ce59bd5dabd0934fd2b62f35",
-      "size": 26265110
+      "sha256": "347651fd48267839cef8f9fcd598dbaea3b1c9235ded1be28a24394d13f1c800",
+      "size": 26489334
     }
   }
 }
