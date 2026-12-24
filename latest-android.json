@@ -1,14 +1,14 @@
 {
-  "version": "0.44.0",
+  "version": "0.45.0",
   "channel": "stable",
-  "pub_date": "2026-12-20T23:02:46.257999Z",
+  "pub_date": "2026-12-24T23:44:20.992374Z",
   "min_supported": "0.38.0",
-  "notes_url": "https://github.com/Cowl-proxy/cowl-releases/releases/tag/0.44.0",
+  "notes_url": "https://github.com/Cowl-proxy/cowl-releases/releases/tag/0.45.0",
   "artifacts": {
     "android-apk": {
       "file": "Cowl-android.apk",
-      "sha256": "5eaf8b9295ddd4eefdd89ae04ce3bed4735d5bace336565deb235e7f2b4046b8",
-      "size": 47842226
+      "sha256": "486f4d2e2c0f35ef09f17a75b5eb35fa49a590df3620bafd5f076437da8cbca3",
+      "size": 47889838
     }
   }
 }
